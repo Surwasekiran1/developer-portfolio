@@ -1,12 +1,16 @@
-# Developer Portfolio — Version 2
+# Kiran Surwase · Automation Studio
 
-[![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![CI](https://github.com/Surwasekiran1/developer-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Surwasekiran1/developer-portfolio/actions/workflows/ci.yml)
+[![GitHub Pages demo](https://img.shields.io/badge/GitHub%20Pages-Open%20demo-blue)](https://surwasekiran1.github.io/developer-portfolio/) [![CI](https://github.com/Surwasekiran1/developer-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Surwasekiran1/developer-portfolio/actions/workflows/ci.yml) [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[![GitHub Pages demo](https://img.shields.io/badge/GitHub%20Pages-Open%20demo-blue)](https://surwasekiran1.github.io/developer-portfolio/)
+**[Explore the live portfolio ↗](https://surwasekiran1.github.io/developer-portfolio/)**
 
-**[Open live demo](https://surwasekiran1.github.io/developer-portfolio/)** · [Developer portfolio](https://surwasekiran1.github.io/developer-portfolio/)
+A compact showcase of practical tools for data quality, AI workflows, and spreadsheets. Browse the filterable project lab, open each live demo, or try the token estimator locally in your browser. The portfolio uses plain HTML, CSS, and JavaScript with no build step or remote runtime assets.
 
-Responsive project catalogue with search and an interactive offline token-estimation demo.
+| Project | What it does | Try it |
+| --- | --- | --- |
+| [Data Annotation Toolkit](https://github.com/Surwasekiran1/data-annotation-toolkit) | Checks YOLO and CVAT labels and exports QC reports | [Live demo](https://data-annotation-toolkit-ks.streamlit.app/) |
+| [AI Toolkit](https://github.com/Surwasekiran1/ai-toolkit) | Renders prompt templates and supports optional model calls | [Live demo](https://ai-toolkit-ks.streamlit.app/) |
+| [Excel Automation Toolkit](https://github.com/Surwasekiran1/excel-automation-toolkit) | Combines compatible workbooks and removes duplicate rows | [Live demo](https://excel-automation-toolkit-ks.streamlit.app/) |
 
 ## Run
 
