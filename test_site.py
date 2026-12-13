@@ -20,3 +20,9 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(Path("site.js").is_file())
         for element in ('id="search"','id="prompt"','id="tokens"'):
             self.assertIn(element,html)
+
+    def test_live_demo_links(self):
+        parser=Links()
+        parser.feed(Path("index.html").read_text(encoding="utf-8"))
+        for project in ("data-annotation-toolkit","ai-toolkit","excel-automation-toolkit"):
+            self.assertIn("https://"+project+"-ks.streamlit.app/",parser.links)
