@@ -18,7 +18,9 @@ Responsive project catalogue with search and an interactive offline token-estima
 
 ## Free deployment
 
-Settings > Pages > Deploy from a branch > main > / (root). Project applications are deployed separately; source links are provided until live URLs exist.
+The portfolio is hosted on GitHub Pages. To redeploy it from GitHub, use **Settings → Pages → Deploy from a branch → `main` → `/ (root)`**.
+
+The three project apps are hosted separately on Streamlit Community Cloud. Their live demo and source links are listed below and on the portfolio site.
 
 ## Explore the projects
 
