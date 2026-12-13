@@ -26,3 +26,11 @@ class SiteTests(unittest.TestCase):
         parser.feed(Path("index.html").read_text(encoding="utf-8"))
         for project in ("data-annotation-toolkit","ai-toolkit","excel-automation-toolkit"):
             self.assertIn("https://"+project+"-ks.streamlit.app/",parser.links)
+
+    def test_accessibility_basics(self):
+        html=Path("index.html").read_text(encoding="utf-8")
+        for marker in ('lang="en"','name="viewport"','for="search"','for="prompt"','aria-live="polite"'):
+            self.assertIn(marker,html)
+    def test_demo_buttons(self):
+        html=Path("index.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count('class="demo"'),3)
