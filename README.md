@@ -1,19 +1,15 @@
-# Developer Portfolio
+# Developer Portfolio — Version 2
 
-A responsive static portfolio for Kiran Surwase, highlighting practical open-source automation projects.
+Responsive project catalogue with search and an interactive offline token-estimation demo.
 
-## Run locally
+## Run
 
-Run `python -m http.server 8000` and open http://localhost:8000.
+`python -m http.server 8000` then open http://localhost:8000.
 
 ## Test
 
-Run `python -m unittest -v`.
+`python -m unittest -v` checks assets and project links.
 
-## Deploy
+## Free deployment
 
-In repository Settings > Pages, select Deploy from a branch, main, and / (root).
-
-## Contribute
-
-Report accessibility or usability issues through GitHub Issues.
+Settings > Pages > Deploy from a branch > main > / (root). Project applications are deployed separately; source links are provided until live URLs exist.
