@@ -14,3 +14,9 @@ class SiteTests(unittest.TestCase):
         parser.feed(Path("index.html").read_text(encoding="utf-8"))
         for project in ("data-annotation-toolkit","ai-toolkit","excel-automation-toolkit"):
             self.assertIn("https://github.com/Surwasekiran1/"+project,parser.links)
+
+    def test_interactive_assets(self):
+        html=Path("index.html").read_text(encoding="utf-8")
+        self.assertTrue(Path("site.js").is_file())
+        for element in ('id="search"','id="prompt"','id="tokens"'):
+            self.assertIn(element,html)
