@@ -1,0 +1,16 @@
+import unittest
+from pathlib import Path
+from html.parser import HTMLParser
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links=[]
+    def handle_starttag(self,tag,attrs):
+        if tag=="a": self.links.append(dict(attrs).get("href"))
+class SiteTests(unittest.TestCase):
+    def test_assets_and_projects(self):
+        self.assertTrue(Path("style.css").is_file())
+        parser=Links()
+        parser.feed(Path("index.html").read_text(encoding="utf-8"))
+        for project in ("data-annotation-toolkit","ai-toolkit","excel-automation-toolkit"):
+            self.assertIn("https://github.com/Surwasekiran1/"+project,parser.links)
